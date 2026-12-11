@@ -1,0 +1,12 @@
+{
+  "project": "QuickJS",
+  "version": "2026-06-04",
+  "license": "MIT",
+  "source": "https://bellard.org/quickjs/",
+  "archive": "https://bellard.org/quickjs/quickjs-2026-06-04.tar.xz",
+  "archive_sha256": "b376e839b322978313d929fd20663b11ba58b75df5a46c126dd19ea2fa70ad2a",
+  "source_directory": "vendor/quickjs-2026-06-04",
+  "license_file": "vendor/quickjs-2026-06-04/LICENSE",
+  "local_changes": "Vendored sources unchanged. tools/build_quickjs.py generates a build copy disabling OS Atomics, supplying custom allocation and using UTC timezone handling. No quickjs-libc filesystem, process or networking bindings are included.",
+  "math_support": "Additional unmodified musl 1.2.5 math sources; see vendor/musl-1.2.5/COPYRIGHT."
+}

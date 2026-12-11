@@ -1,0 +1,24 @@
+{
+  "mbedtls": {
+    "version": "4.3.0",
+    "source": "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-4.3.0/mbedtls-4.3.0.tar.bz2",
+    "sha256": "1c87cba094cb40f097ebe0eba440a74939b71dab4e1d0d566bc90749ff381d18",
+    "license": "Apache-2.0 OR GPL-2.0-or-later",
+    "license_file": "vendor/mbedtls/LICENSE"
+  },
+  "tf_psa_crypto": {
+    "commit": "1161f3fc92b07e4d9f88a80ea735891de20308a7",
+    "archive_sha256": "a2439385c72c6108ed36302f20657359be43976fff92c118767c25a5c4623328",
+    "license_file": "vendor/mbedtls/tf-psa-crypto/LICENSE"
+  },
+  "mbedtls_framework": {
+    "commit": "ced31491c5ec907a6be533512f19dc1779230ac1",
+    "archive_sha256": "55b142f681f7d2ea33a6fc053152631d67282ebfb91f3cc7c6e4f2451bfa0d25",
+    "license_file": "vendor/mbedtls/framework/LICENSE"
+  },
+  "ca_bundle": {
+    "source": "https://curl.se/ca/cacert.pem",
+    "sha256": "e356a5219f234da64b8589947e3a6f1ed9fc0906358c8d354d804bf3c0ff2f12",
+    "license": "Mozilla CA Certificate Program; see https://curl.se/docs/caextract.html"
+  }
+}

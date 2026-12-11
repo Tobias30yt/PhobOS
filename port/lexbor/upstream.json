@@ -1,0 +1,27 @@
+{
+  "project": "Lexbor",
+  "version": "3.0.0",
+  "license": "Apache-2.0",
+  "release": "https://github.com/lexbor/lexbor/releases/tag/v3.0.0",
+  "archive": "https://codeload.github.com/lexbor/lexbor/zip/refs/tags/v3.0.0",
+  "archive_sha256": "7a791c914cadc0ac24ae0c2421d53ea8e92d840a99f4e01ee1519b8d243eff68",
+  "source_directory": "vendor/lexbor-3.0.0",
+  "modules": [
+    "core",
+    "dom",
+    "html",
+    "ns",
+    "tag",
+    "encoding",
+    "unicode",
+    "punycode",
+    "url",
+    "css",
+    "selectors"
+  ],
+  "local_changes": "Upstream sources unchanged. The freestanding build uses port/lexbor/memory.c in place of upstream platform allocation functions.",
+  "license_files": [
+    "vendor/lexbor-3.0.0/LICENSE",
+    "vendor/lexbor-3.0.0/NOTICE"
+  ]
+}

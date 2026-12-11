@@ -1,0 +1,11 @@
+{
+  "project": "lwIP",
+  "version": "2.2.1",
+  "tag": "STABLE-2_2_1_RELEASE",
+  "source": "https://github.com/lwip-tcpip/lwip",
+  "archive": "https://codeload.github.com/lwip-tcpip/lwip/zip/refs/tags/STABLE-2_2_1_RELEASE",
+  "archive_sha256": "2fdef2de21a907f7d590e91d46ff041e2bd0407f0ab1e82c37d7d39d60cbfd78",
+  "license": "BSD-3-Clause",
+  "license_file": "vendor/lwip-STABLE-2_2_1_RELEASE/COPYING",
+  "local_upstream_edits": false
+}

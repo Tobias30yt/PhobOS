@@ -1,0 +1,9 @@
+MEDIA.PNG is a modified rasterization of the Font Awesome Free "music" icon.
+
+Copyright 2024 Fonticons, Inc.
+Source: https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/solid/music.svg
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: recolored the glyph white, added a blue-purple rounded background,
+scaled it, and converted the SVG to PNG for the PhobOS taskbar.
